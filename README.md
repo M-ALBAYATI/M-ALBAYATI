@@ -1,18 +1,8 @@
-<div align="center">
+**C# / .NET Full Stack Developer** · Angular · React — building enterprise healthcare software at **Acıbadem Healthcare Group**, Istanbul.
 
-# Mübarek ALBAYATI
-
-**C# / .NET Full Stack Developer** &nbsp;·&nbsp; Angular &nbsp;·&nbsp; React
-
-Building enterprise healthcare software at **Acıbadem Healthcare Group** — Istanbul, Türkiye
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m%C3%BCbarek-albayati/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubapc1@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=googlechrome&logoColor=white)](https://albay-ati.com.tr/)
-
-</div>
-
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m%C3%BCbarek-albayati/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mubapc1@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat&logo=googlechrome&logoColor=white)](https://albay-ati.com.tr/)
 
 ### About me
 
@@ -43,10 +33,18 @@ Building enterprise healthcare software at **Acıbadem Healthcare Group** — Is
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jquery/jquery-original.svg" width="40" height="40" alt="jQuery" title="jQuery" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/angularmaterial/angularmaterial-original.svg" width="40" height="40" alt="Angular Material" title="Angular Material" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" width="40" height="40" alt="Bootstrap" title="Bootstrap" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
-      <br>Kendo UI · Nebular
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>UI Libraries</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/angularmaterial/angularmaterial-original.svg" width="40" height="40" align="absmiddle" alt="Angular Material" title="Angular Material" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" width="40" height="40" align="absmiddle" alt="Bootstrap" title="Bootstrap" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" align="absmiddle" alt="Tailwind CSS" title="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Kendo_UI-FF6358?style=for-the-badge" align="absmiddle" alt="Kendo UI" />
+      <img src="https://img.shields.io/badge/Nebular-3366FF?style=for-the-badge" align="absmiddle" alt="Nebular" />
     </td>
   </tr>
   <tr>
