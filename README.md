@@ -115,7 +115,8 @@
   <tr>
     <td width="96" valign="top"><a href="https://github.com/M-ALBAYATI/Atlas"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/atlas-logo.svg" width="80" alt="Atlas logo"></a></td>
     <td valign="top">
-      <b><a href="https://github.com/M-ALBAYATI/Atlas">Atlas</a></b> — code map, Jira dashboard and AI-driven test automation for a large hospital information system · <a href="https://m-albayati.github.io/Atlas/"><b>Live demo</b></a> (fake data)<br><br>
+      <a href="https://github.com/M-ALBAYATI/Atlas"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/atlas-wordmark.svg" width="300" alt="Atlas Medical"></a><br>Code map, Jira dashboard and AI-driven test automation for a large hospital information system · <a href="https://m-albayati.github.io/Atlas/"><b>Live demo</b></a> (fake data)<br>
+      Designed and built on my own initiative at <b>Acıbadem Healthcare Group</b> for its hospital information system; this public showcase uses fake data and is not an official Acıbadem product.<br><br>
       • <b>Code map</b> for 4 applications: every screen traced from button to Web API, DAL, PL/SQL procedure and table<br>
       • <b>AI test agent</b>: reads a Jira item, plans the test, drives the browser through custom MCP servers, returns evidence, video and PDF report<br>
       • <b>AI documentation</b>: item documents and interactive screen guides generated and reviewed by agents<br>
