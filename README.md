@@ -1,60 +1,109 @@
-- 👨‍💻 All of my projects are available at [https://albay-ati.com.tr/](https://albay-ati.com.tr/)
+<div align="center">
 
-- 📫 **mubapc1@gmail.com**
+# Mübarek ALBAYATI
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mübarek albayati" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mübarek albayati" height="30" width="40" /></a>
-</p>
+**C# / .NET Full Stack Developer** &nbsp;·&nbsp; Angular &nbsp;·&nbsp; React
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://angular.io" target="_blank" rel="noreferrer">
-    <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/>
-  </a>
-  <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>
-  </a>
-</p>
+Building enterprise healthcare software at **Acıbadem Healthcare Group** — Istanbul, Türkiye
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m%C3%BCbarek-albayati/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubapc1@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=googlechrome&logoColor=white)](https://albay-ati.com.tr/)
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=m-albayati&show_icons=true&locale=en&layout=compact" alt="m-albayati" /></p>
+</div>
+
+---
+
+### About me
+
+- 🏥 3 years building **enterprise healthcare, ERP and integration** applications
+- ⚙️ Back end with **C#, .NET / .NET Core, ASP.NET MVC, Web API**, Entity Framework and Dapper
+- 🖥️ Front end with **Angular, React and TypeScript**
+- 🗄️ Data on **Oracle DB & PL/SQL** — procedures, query optimization, SQL tuning
+- 🌍 Turkish (native) · Arabic (C2) · English (B2)
+
+### Tech stack
+
+<table>
+  <tr>
+    <td width="130"><b>Backend</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" title="C#" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" width="40" height="40" alt=".NET" title=".NET / .NET Core / ASP.NET" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/swagger/swagger-original.svg" width="40" height="40" alt="Swagger" title="Swagger / OpenAPI" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="40" height="40" alt="Postman" title="Postman" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/angular/angular-original.svg" width="40" height="40" alt="Angular" title="Angular" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jquery/jquery-original.svg" width="40" height="40" alt="jQuery" title="jQuery" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/angularmaterial/angularmaterial-original.svg" width="40" height="40" alt="Angular Material" title="Angular Material" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" width="40" height="40" alt="Bootstrap" title="Bootstrap" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Database</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/oracle/oracle-original.svg" width="40" height="40" alt="Oracle" title="Oracle DB / PL-SQL" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40" height="40" alt="MSSQL" title="MSSQL" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" width="40" height="40" alt="Redis" title="Redis" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps & Cloud</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azuredevops/azuredevops-original.svg" width="40" height="40" alt="Azure DevOps" title="Azure DevOps CI/CD" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg" width="40" height="40" alt="Azure" title="Azure VM / ACR" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker / Docker Compose" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nginx/nginx-original.svg" width="40" height="40" alt="Nginx" title="Nginx" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
+    </td>
+  </tr>
+</table>
+
+<sub>Also: Entity Framework · Dapper · LINQ · Hangfire · Kendo UI · Clean Architecture · Microservices · JWT / OAuth 2.0 · Kubernetes & RabbitMQ (basic)</sub>
+
+### Work highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>e-Nabız Integration</b><br>
+      Clean Architecture services with Redis caching and JWT auth; Hangfire jobs sending clinical data to Ministry of Health services.<br>
+      <sub>.NET Core · Angular · Oracle · Hangfire</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>MM – Material Management & ERP</b><br>
+      Microservice back ends for transfers, requests and shipping; end-to-end daily inventory count module.<br>
+      <sub>.NET Core · Dapper · ASP.NET MVC · Kendo UI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>CM – Clinic Management</b><br>
+      Medication, treatment, reporting and surgery workflows for physicians, nurses and pharmacists.<br>
+      <sub>ASP.NET MVC 5 · Web API · jQuery · PL/SQL</sub>
+    </td>
+    <td valign="top">
+      <b>CM-Admin</b><br>
+      Admin screens replacing manual database changes with faster, controlled and secure operations.<br>
+      <sub>.NET 7 · Angular 15 · Angular Material</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Company projects — source code is private.</sub>
+
+### Side projects
+
+- [**Net8 Clean Architecture Practices**](https://github.com/M-ALBAYATI/Net8-CleanArchitecture-Practices) — .NET 8 Web API with Domain / Application / Persistence layers
+- [**ASP.NET MVC 5 Online Commerce Automation**](https://github.com/M-ALBAYATI/Asp.net-MVC5_Online-Ticari-Otomasyon) — inventory, sales and customer management
+- [**React.js projects**](https://github.com/M-ALBAYATI?tab=repositories&q=React.js) — portfolio, e-commerce store and smaller React apps
