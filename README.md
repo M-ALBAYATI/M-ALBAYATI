@@ -32,6 +32,7 @@ Building enterprise healthcare software at **Acıbadem Healthcare Group** — Is
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" width="40" height="40" alt=".NET" title=".NET / .NET Core / ASP.NET" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/swagger/swagger-original.svg" width="40" height="40" alt="Swagger" title="Swagger / OpenAPI" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="40" height="40" alt="Postman" title="Postman" />
+      <br>Entity Framework · Dapper · LINQ · Hangfire
     </td>
   </tr>
   <tr>
@@ -45,6 +46,7 @@ Building enterprise healthcare software at **Acıbadem Healthcare Group** — Is
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/angularmaterial/angularmaterial-original.svg" width="40" height="40" alt="Angular Material" title="Angular Material" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" width="40" height="40" alt="Bootstrap" title="Bootstrap" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
+      <br>Kendo UI · Nebular
     </td>
   </tr>
   <tr>
@@ -65,11 +67,18 @@ Building enterprise healthcare software at **Acıbadem Healthcare Group** — Is
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker / Docker Compose" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nginx/nginx-original.svg" width="40" height="40" alt="Nginx" title="Nginx" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-original.svg" width="40" height="40" alt="Kubernetes" title="Kubernetes" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Architecture</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rabbitmq/rabbitmq-original.svg" width="40" height="40" alt="RabbitMQ" title="RabbitMQ" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/oauth/oauth-original.svg" width="40" height="40" alt="OAuth" title="JWT / OAuth 2.0" />
+      <br>Clean Architecture · Microservices · SOLID · JWT / OAuth 2.0
     </td>
   </tr>
 </table>
-
-<sub>Also: Entity Framework · Dapper · LINQ · Hangfire · Kendo UI · Clean Architecture · Microservices · JWT / OAuth 2.0 · Kubernetes & RabbitMQ (basic)</sub>
 
 ### Work highlights
 
