@@ -109,6 +109,25 @@
 
 <sub>Company projects — source code is private.</sub>
 
+### Featured project
+
+<table>
+  <tr>
+    <td width="96" valign="top"><a href="https://github.com/M-ALBAYATI/Atlas"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/atlas-logo.svg" width="80" alt="Atlas logo"></a></td>
+    <td valign="top">
+      <b><a href="https://github.com/M-ALBAYATI/Atlas">Atlas</a></b> — code map, Jira dashboard and AI-driven test automation for a large hospital information system · <a href="https://m-albayati.github.io/Atlas/"><b>Live demo</b></a> (fake data)<br><br>
+      • <b>Code map</b> for 4 applications: every screen traced from button to Web API, DAL, PL/SQL procedure and table<br>
+      • <b>AI test agent</b>: reads a Jira item, plans the test, drives the browser through custom MCP servers, returns evidence, video and PDF report<br>
+      • <b>AI documentation</b>: item documents and interactive screen guides generated and reviewed by agents<br>
+      • <b>Jira dashboard</b>: scope report, team workload, board and a ready test card for every item<br>
+      <sub>Python · JavaScript · Claude Code · MCP · Playwright · Docker · nginx · Jira / Azure DevOps APIs</sub>
+    </td>
+  </tr>
+</table>
+
+<a href="https://m-albayati.github.io/Atlas/"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/ekran/jira-genel.jpg" width="49%" alt="Atlas Jira overview"></a>
+<a href="https://m-albayati.github.io/Atlas/"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/ekran/cm-ekran-tablo.jpg" width="49%" alt="Atlas screen to table map"></a>
+
 ### Side projects
 
 - [**Net8 Clean Architecture Practices**](https://github.com/M-ALBAYATI/Net8-CleanArchitecture-Practices) — .NET 8 Web API with Domain / Application / Persistence layers
