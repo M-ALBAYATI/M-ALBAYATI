@@ -149,6 +149,6 @@
 
 ### Side projects
 
-- [**Net8 Clean Architecture Practices**](https://github.com/M-ALBAYATI/Net8-CleanArchitecture-Practices) — .NET 8 Web API with Domain / Application / Persistence layers
-- [**ASP.NET MVC 5 Online Commerce Automation**](https://github.com/M-ALBAYATI/Asp.net-MVC5_Online-Ticari-Otomasyon) — inventory, sales and customer management
-- [**React.js projects**](https://github.com/M-ALBAYATI?tab=repositories&q=React.js) — portfolio, e-commerce store and smaller React apps
+- [**Net8 Clean Architecture Practices**](https://github.com/M-ALBAYATI/clean-architecture-practices) — .NET 8 Web API with Domain / Application / Persistence layers
+- [**ASP.NET MVC 5 Online Commerce Automation**](https://github.com/M-ALBAYATI/online-commerce-automation) — inventory, sales and customer management
+- [**React.js projects**](https://github.com/search?q=user%3AM-ALBAYATI+topic%3Areact&type=repositories) — portfolio, e-commerce store and smaller React apps
