@@ -12,6 +12,44 @@
 - 🗄️ Data on **Oracle DB & PL/SQL** — procedures, query optimization, SQL tuning
 - 🌍 Turkish (native) · Arabic (C2) · English (B2)
 
+### Featured projects
+
+<table>
+  <tr>
+    <td width="96" valign="top"><a href="https://github.com/M-ALBAYATI/Atlas"><img src="assets/atlas-logo.svg" width="80" alt="Atlas logo"></a></td>
+    <td valign="top">
+      <a href="https://github.com/M-ALBAYATI/Atlas"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/atlas-wordmark.svg" width="300" alt="Atlas Medical"></a><br>Code map, Jira dashboard and AI-driven test automation for a large hospital information system · <a href="https://m-albayati.github.io/Atlas/"><b>Live demo</b></a> (fake data)<br>
+      Designed and built on my own initiative at <b>Acıbadem Healthcare Group</b> for its hospital information system; this public showcase uses fake data and is not an official Acıbadem product.<br><br>
+      • <b>Code map</b> for 4 applications: every screen traced from button to Web API, DAL, PL/SQL procedure and table; UI map, form questions, column meanings and business processes<br>
+      • <b>Jira dashboard</b>: scope report, team workload, board and a ready test card for every item<br>
+      • <b>AI test agent</b>: reads a Jira item, plans the test, drives the browser through custom MCP servers, returns steps, video and PDF report<br>
+      • <b>AI documentation</b>: item documents and interactive screen guides written and reviewed by agents<br>
+      • One page, rebuilt automatically from the sources every day · Ctrl K search · PNG / PDF export<br>
+      <sub>Python · JavaScript · Claude Code · MCP · Playwright · Docker · nginx · Jira / Azure DevOps APIs</sub>
+    </td>
+  </tr>
+</table>
+
+<a href="https://m-albayati.github.io/Atlas/"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/ekran/jira-genel.jpg" width="49%" alt="Atlas Jira overview"></a>
+<a href="https://m-albayati.github.io/Atlas/"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/ekran/cm-ekran-tablo.jpg" width="49%" alt="Atlas screen to table map"></a>
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/M-ALBAYATI/JobRadar"><img src="https://raw.githubusercontent.com/M-ALBAYATI/JobRadar/master/docs/jobradar-logo.svg" width="260" alt="JobRadar"></a><br>Personal tool that tracks software job postings of banks, insurance and tech companies in Türkiye · <a href="https://m-albayati.github.io/JobRadar/"><b>Project page</b></a><br><br>
+      • <b>Crawling</b>: 100+ companies, 24 active sources (career sites, Workday / Oracle HCM / iCIMS / Lever portals, job boards); new, updated and removed postings marked on every run<br>
+      • <b>Classification</b>: rule engine for field, seniority and technologies, Claude second opinion when unsure, duplicate detection<br>
+      • <b>Panel</b>: list / card / table views, full-text search, filters and a "skills I know first" ranking<br>
+      • <b>AI application assistant</b>: posting summary, cover letter and form answer drafts; a Claude Code skill fills the portal form with my approval<br>
+      • Exam-based public hiring calendar, source health, company and technology trend reports · 58 offline tests<br>
+      <sub>Python 3.12 · httpx · SQLite (FTS5) · SQLAlchemy · Alembic · Streamlit · Anthropic API · Claude Code · MCP · Playwright</sub>
+    </td>
+  </tr>
+</table>
+
+<a href="https://m-albayati.github.io/JobRadar/"><img src="https://raw.githubusercontent.com/M-ALBAYATI/JobRadar/master/docs/ekran/bugun.jpg" width="49%" alt="JobRadar today page"></a>
+<a href="https://m-albayati.github.io/JobRadar/"><img src="https://raw.githubusercontent.com/M-ALBAYATI/JobRadar/master/docs/ekran/ilan-detay.jpg" width="49%" alt="JobRadar posting detail"></a>
+
 ### Tech stack
 
 <table>
@@ -108,26 +146,6 @@
 </table>
 
 <sub>Company projects — source code is private.</sub>
-
-### Featured project
-
-<table>
-  <tr>
-    <td width="96" valign="top"><a href="https://github.com/M-ALBAYATI/Atlas"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/atlas-logo.svg" width="80" alt="Atlas logo"></a></td>
-    <td valign="top">
-      <a href="https://github.com/M-ALBAYATI/Atlas"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/atlas-wordmark.svg" width="300" alt="Atlas Medical"></a><br>Code map, Jira dashboard and AI-driven test automation for a large hospital information system · <a href="https://m-albayati.github.io/Atlas/"><b>Live demo</b></a> (fake data)<br>
-      Designed and built on my own initiative at <b>Acıbadem Healthcare Group</b> for its hospital information system; this public showcase uses fake data and is not an official Acıbadem product.<br><br>
-      • <b>Code map</b> for 4 applications: every screen traced from button to Web API, DAL, PL/SQL procedure and table<br>
-      • <b>AI test agent</b>: reads a Jira item, plans the test, drives the browser through custom MCP servers, returns evidence, video and PDF report<br>
-      • <b>AI documentation</b>: item documents and interactive screen guides generated and reviewed by agents<br>
-      • <b>Jira dashboard</b>: scope report, team workload, board and a ready test card for every item<br>
-      <sub>Python · JavaScript · Claude Code · MCP · Playwright · Docker · nginx · Jira / Azure DevOps APIs</sub>
-    </td>
-  </tr>
-</table>
-
-<a href="https://m-albayati.github.io/Atlas/"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/ekran/jira-genel.jpg" width="49%" alt="Atlas Jira overview"></a>
-<a href="https://m-albayati.github.io/Atlas/"><img src="https://raw.githubusercontent.com/M-ALBAYATI/Atlas/main/docs/ekran/cm-ekran-tablo.jpg" width="49%" alt="Atlas screen to table map"></a>
 
 ### Side projects
 
